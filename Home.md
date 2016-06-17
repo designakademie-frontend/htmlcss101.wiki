@@ -8,6 +8,11 @@
 [XCODE download](https://developer.apple.com/xcode/)
 ### Git
 Installieren unter [git scm download](https://git-scm.com/download/mac)
+### Browser
+- Chrome
+- Opera
+- Mozilla Firefox
+- Safari
 
 ## Plugins
 
