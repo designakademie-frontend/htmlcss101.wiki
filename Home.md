@@ -5,7 +5,7 @@
 ## Tools
 
 ### Git
-Installieren unter [https://www.google.de/search?sourceid=chrome-psyapi2&ion=1&espv=2&ie=UTF-8&q=install%20git%20mac%20os&oq=install%20git%20mac%20os&aqs=chrome..69i57.2409j0j1](git scm)
+Installieren unter [git scm download](https://git-scm.com/download/mac)
 
 ## Plugins
 
