@@ -24,6 +24,13 @@ Installieren unter [git scm download](https://git-scm.com/download/mac)
 - Mozilla Firefox
 - Safari
 
+## Terminal / Command line 
+`ls – Zeigt den aktuellen Verzeichnisinhalt an`
+`cd – Wechsel ins Home-Verzeichnis dieses Users`
+`cd .. – Wechsel in das übergeordnete Verzeichnis`
+`cd VERZEICHNIS – Wechsel in VERZEICHNIS (relativ vom aktuellen Standort aus)`
+`cd PFAD/ZUM/VERZEICHNIS – Verzeichniswechsel mit Hilfe einer vollständigen Pfadangabe.`
+
 ## Plugins
 
 
