@@ -7,6 +7,16 @@
 ### XCODE
 [XCODE download](https://developer.apple.com/xcode/)
 ### Git
+      - fetch
+      - rebase
+      - status
+      - reset
+      - commit
+      - blame
+      - push
+      - Branches
+      - Flags
+      - Changelog
 Installieren unter [git scm download](https://git-scm.com/download/mac)
 ### Browser
 - Chrome
