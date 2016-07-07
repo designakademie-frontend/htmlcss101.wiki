@@ -3,6 +3,10 @@
 
 
 ## Wichtige Tools
+
+#### XCODE
+[XCODE download](https://developer.apple.com/xcode/)
+
 #### Homebrew
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
@@ -18,9 +22,6 @@
 
 #### browser-sync.js
 `npm install -g browser-sync`
-
-#### XCODE
-[XCODE download](https://developer.apple.com/xcode/)
 
 #### Git
       - fetch
