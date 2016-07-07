@@ -11,11 +11,11 @@
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
 #### NVM
-`brew install nvm`
-`export NVM_DIR=~/.nvm`
-`source $(brew --prefix nvm)/nvm.sh`
-`nvm install 5`
-`nvm use 5`
+1. `brew install nvm`
+2. `export NVM_DIR=~/.nvm`
+3. `source $(brew --prefix nvm)/nvm.sh`
+4. `nvm install 5`
+5. `nvm use 5`
 
 #### HARP.js
 `npm install -g harp`
