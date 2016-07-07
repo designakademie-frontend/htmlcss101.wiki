@@ -45,7 +45,7 @@ Installieren unter [git scm download](https://git-scm.com/download/mac)
 ## Terminal / Command line 
 1. `ls` – Zeigt den aktuellen Verzeichnisinhalt an
 2. `cd` – Wechsel ins Home-Verzeichnis dieses Users
-3. `cd` .. – Wechsel in das übergeordnete Verzeichnis
+3. `cd ..` – Wechsel in das übergeordnete Verzeichnis
 4. `cd` VERZEICHNIS – Wechsel in VERZEICHNIS (relativ vom aktuellen Standort aus)
 5. `cd` PFAD/ZUM/VERZEICHNIS – Verzeichniswechsel mit Hilfe einer vollständigen Pfadangabe.
 
