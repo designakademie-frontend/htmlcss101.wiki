@@ -35,6 +35,9 @@
       - Flags
       - Changelog
 
+#### Koala Auto Compiling
+[Koala](http://koala-app.com/)
+
 Installieren unter [git scm download](https://git-scm.com/download/mac)
 ### Browser
 - Chrome
