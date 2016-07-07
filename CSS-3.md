@@ -16,7 +16,8 @@
 ##### Koala Preprocessing http://koala-app.com/
 
 ## Plugins
-
+#### Sass
+`sass --watch .`
 
 ## Literature
 
