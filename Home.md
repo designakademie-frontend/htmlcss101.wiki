@@ -3,10 +3,16 @@
 
 
 ## Wichtige Tools
+#### Homebrew
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-### XCODE
+#### NVM
+`brew install nvm`
+
+#### XCODE
 [XCODE download](https://developer.apple.com/xcode/)
-### Git
+
+#### Git
       - fetch
       - rebase
       - status
@@ -17,6 +23,7 @@
       - Branches
       - Flags
       - Changelog
+
 Installieren unter [git scm download](https://git-scm.com/download/mac)
 ### Browser
 - Chrome
