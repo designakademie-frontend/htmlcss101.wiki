@@ -8,6 +8,16 @@
 
 #### NVM
 `brew install nvm`
+`export NVM_DIR=~/.nvm`
+`source $(brew --prefix nvm)/nvm.sh`
+`nvm install 5`
+`nvm use 5`
+
+#### HARP.js
+`npm install -g harp`
+
+#### browser-sync.js
+`npm install -g browser-sync`
 
 #### XCODE
 [XCODE download](https://developer.apple.com/xcode/)
