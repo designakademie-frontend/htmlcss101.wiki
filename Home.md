@@ -36,6 +36,13 @@
       - Changelog
 Installieren unter [git scm download](https://git-scm.com/download/mac)
 
+
+#### Bower Frontend Package Manager
+`npm install -g bower`
+`bower install _______`
+[bower.io/search](http://bower.io/search)
+
+
 #### Koala Auto Compiling
 [Koala](http://koala-app.com/)
 
